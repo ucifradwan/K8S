@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K8s Demo App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <p class="eyebrow">Docker + Kubernetes course project</p>
+    <h1>Hello from a container</h1>
+    <p class="lead">
+      This page is served by nginx from inside a Docker image, running as one of
+      three Kubernetes pods.
+    </p>
+
+    <section class="panel">
+      <h2>Which pod answered?</h2>
+      <p class="pod" id="pod">loading...</p>
+      <p class="hint">Refresh a few times: with three replicas the name changes.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Small demo</h2>
+      <p>Clicks in this browser: <strong id="count">0</strong></p>
+      <button id="click">Click me</button>
+    </section>
+
+    <footer>
+      <span id="clock"></span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
